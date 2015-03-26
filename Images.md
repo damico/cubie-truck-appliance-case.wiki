@@ -1,6 +1,6 @@
 Welcome to the cubie-truck-appliance-case wiki!
 
-!(https://raw.githubusercontent.com/damico/cubie-truck-appliance-case/master/case-closed-1.png)
+![Case closed - front](https://raw.githubusercontent.com/damico/cubie-truck-appliance-case/master/case-closed-1.png)
 
 !(https://raw.githubusercontent.com/damico/cubie-truck-appliance-case/master/case-closed-2.png)
 
